@@ -1141,7 +1141,6 @@ count: false
 ---
 
 class: black-slide, middle
-count: false
 
 ## Практичне значення отриманих результатів 1
 
@@ -1151,7 +1150,6 @@ count: false
 ---
 
 class: black-slide, middle
-count: false
 
 ## Практичне значення отриманих результатів 2
 
@@ -1163,7 +1161,6 @@ count: false
 ---
 
 class: black-slide, middle
-count: false
 
 ## Практичне значення отриманих результатів 3
 
@@ -1174,7 +1171,6 @@ count: false
 ---
 
 class: black-slide, middle
-count: false
 
 ## Практичне значення отриманих результатів 4
 
@@ -1183,7 +1179,6 @@ count: false
 ---
 
 class: black-slide, middle
-count: false
 
 ## Практичне значення отриманих результатів 5
 
@@ -1192,7 +1187,6 @@ count: false
 ---
 
 class: black-slide, middle
-count: false
 
 ## Практичне значення отриманих результатів 6
 
