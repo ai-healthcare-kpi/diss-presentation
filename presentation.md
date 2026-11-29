@@ -890,6 +890,7 @@ class: middle
 
 ---
 
+exclude: true
 class: middle 
 
 .width-100[![](./figures/pic/sh-gender.png)]
