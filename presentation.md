@@ -914,6 +914,7 @@ class: middle
 
 ---
 
+exclude: true
 class: middle, center
 
 .width-85[![](./figures/pic/sh-seg-train.png)]
