@@ -64,12 +64,9 @@ background-size: cover
   2. Мета і задачі дослідження <br>
   3. Наукові положення, що виносяться на захист<br>
   4. Об’єкт і предмет дослідження <br>
-  <!-- 6. Апробація результатів дисертації <br>
-  7. Зв'язок з науковими програмами <br> -->
-  5. Переваги та недолiки деяких iснуючих методiв <br>
-  6. Розроблені та вдосконалені методи <br>
-  7. Аналіз і обговорення отриманих результатів <br>
-  8. Практичне значення отриманих результатів <br>  
+  5. Розроблені та вдосконалені методи <br>
+  6. Аналіз і обговорення отриманих результатів <br>
+  7. Практичне значення отриманих результатів <br>  
 </p>]
 
 ---
@@ -386,83 +383,6 @@ class: black-slide, middle
 
 ---
 
-
-
-
-class: blue-slide, middle, center
-count: false
-
-.larger-xx[Переваги та недолiки деяких iснуючих методiв]
-
-Методи аналізу  візуальних даних на основі згорткових мереж
-
----
-
-exclude: true
-class:  middle
-
-.width-100[![](./figures/pic/lung3.png)]
-
-.footnote[[Kaggle Data Science Bowl 2017](https://www.kaggle.com/c/data-science-bowl-2017)]
-
-???
-Легені живлять нас киснем, необхідним для транспортування кров'ю до клітин і вироблення енергії, водночас видаляючи з організму вуглекислий газ (CO₂) — продукт клітинного метаболізму.
-
----
-
-
-class: black-slide, middle
-.center[<iframe src="cnn_architectures_table.html" width="770" height="450" style="border:none;"></iframe>]
-
----
-
-exclude: true
-class: black-slide, middle, 
-
-## Вiзуальне сприйняття інформації 
-
-.center[<iframe src="human-machine.html" width="600" height="600" style="border:none;"></iframe>]
-
-людиною vs комп’ютером
-
----
-
-
-background-image: url("./figures/pic/convout4.png")
-background-size: contain
-## Обчислення карти ознак у згортковому шарі
----
-
-background-image: url("./figures/pic/filters.png")
-background-size: contain
-## Згортка рентгенограми за допомогою різних фiльтрiв
----
-
-
-background-image: url("./figures/pic/DepthwiseSeparable.png")
-background-size: contain
-# Роздiльна згортка по глибинi
----
-
-exclude: true
-background-image: url("./figures/pic/Batch-Size.png")
-background-size: contain
-# Вплив розміру пакета даних
-
-<br><br><br><br><br><br><br><br>
-<br><br><br><br><br><br>
-.smaller-xx[Досліджено систематичний вплив розмiру пакета даних (batch size) на продуктивнiсть GPU (NVIDIA
-Tesla K80) та TPU (Google Cloud TPUv2) пiд час етапiв навчання та передбачення нейронної мережi, яка складалась з трьох згорткових та двох повнозв’язних шарiв.]
-
----
-
-exclude: true
-class:  middle
-# Прискорення обчислень на GPU K80 vs TPUv2
-
-.width-90[![](./figures/pic/tpu-vs-gpu.png)]
-
----
 
 class: blue-slide, middle, center
 count: false
