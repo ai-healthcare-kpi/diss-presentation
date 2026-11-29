@@ -928,6 +928,8 @@ class: middle
 .width-100[![](./figures/pic/sh-mean.png)]
 .center.caption-fig[Усередненi та згладженi значення точностi а) та втрат б) навчання та валiдацiї на наборах даних: сегментованому наборi SH (червоний колiр), сегментованому наборi SH з розширенням даних без втрат iнформацiї (синiй колiр) та сегментованому наборi SH з розширенням даних з втратою iнформацiї (зелений колiр)]
 
+.smaller-xx[Розширення даних без втрат інформації включало: дзеркальні відбиття (вліво-вправо та вгору-вниз) і повороти на 90n градусів, де $n = 1, 2, 3$. З втратою інформації: повороти на 5 градусів.]
+
 ---
 
 class: middle, center 
@@ -970,22 +972,22 @@ class: middle, center
 
 ---
 
-class: middle, center 
+class: middle
+background-image: url(./figures/pic/as-roc.png)
+background-size: contain
+background-repeat: no-repeat
+background-position: center
 
-.width-80[![](./figures/pic/as-roc.png)]
-
-???
-ROC-крiвi та значення AUC для моделi, навченої на оригiнальному наборi даних iз застосуванням аугментацiї (OA). По
-вертикальнiй осi вiдкладено значення показника iстиннопозитивних результатiв (True Positive Rate, TPR), а по горизонтальнiй – частку
-хибнопозитивних результатiв (False Positive Rate, FPR). Кольоровi точки вiдображають данi трьох експертiв радiологiв (Rad1, Rad2,
-Rad3) та їхню бiльшiсть голосiв (RadMaj) для порiвняння за вiдповiдними захворюваннями
+<div style="position: absolute; right: 5em; bottom: 3.8em; text-align: right; max-width: 40%;" class="smaller-xx">
+ROC-криві та значення AUC для моделі, навченої на оригінальному наборі даних з аугментацією (OA)
+</div>
 
 ---
 
 class: middle, center 
 
 .width-100[![](./figures/pic/output_64_2-small.png)]
-.center.caption-fig[Вiзуалiзацiя теплових мап для тестових зображень]
+.center.caption-fig[Вiзуалiзацiя теплових мап для тестових зображень на основі зваженого градієнтом відображення активації класу (GradCAM)]
 
 ---
 
@@ -1112,6 +1114,7 @@ class: middle
 
 ---
 
+exclude: true
 class: middle, center
 
 .width-80[![](./figures/pic/ipc-all.png)]
@@ -1122,7 +1125,7 @@ class: middle, center
 class: middle, center
 
 .width-100[![](./figures/pic/serviceplatf.png)]
-.center.caption-fig[Інтеграція розроблених методів до складу платформи дистанційного автоматизованого виявлення та діагностики патологій та аномалій у медичних даних]
+
 
 ---
 
