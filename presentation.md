@@ -91,6 +91,7 @@ motivations, opportunities, risks, and use cases, 2025.](https://www.optomed.com
 
 ---
 
+exclude: true
 class:  black-slide, middle
 
 .width-110[![](./figures/pic/ai-usage.png)]
@@ -593,11 +594,14 @@ background-size: contain
 
 ---
 
-class: middle, 
+
+class: middle,
+
+## Метод класифiкацiї у федеративному навчаннi за допомогою ансамблю опорних моделей LCNet050
 
 .center.width-100[![](./figures/pic/fl-bb.png)]
 
-.center.caption-fig[Метод класифiкацiї у федеративному навчаннi за допомогою ансамблю опорних моделей LCNet050]
+<!-- .center.caption-fig[Метод класифiкацiї у федеративному навчаннi за допомогою ансамблю опорних моделей LCNet050] -->
 
 ---
 exclude: true
@@ -735,6 +739,7 @@ class: black-slide, middle,
 
 ---
 
+exclude: true 
 class: black-slide, middle, 
 
 # JSRT vs BSE-JSRT
@@ -972,6 +977,7 @@ class: middle, center
 
 ---
 
+exclude: true 
 class: middle
 background-image: url(./figures/pic/as-roc.png)
 background-size: contain
@@ -1056,6 +1062,7 @@ class: middle
 
 ---
 
+exclude: true 
 class: middle 
 
 .width-100[![](./figures/pic/cifar-ipc.png)]
@@ -1094,6 +1101,7 @@ class: middle
 
 ---
 
+exclude: true 
 class: middle 
 
 .width-100[![](./figures/pic/derma-ipc.png)]
@@ -1101,6 +1109,7 @@ class: middle
 
 ---
 
+exclude: true 
 class: middle 
 
 .width-100[![](./figures/pic/retana-ipc.png)]
@@ -1123,6 +1132,7 @@ class: middle, center
 
 ---
 
+exclude: true 
 class: middle, center
 
 .width-100[![](./figures/pic/serviceplatf.png)]
@@ -1130,6 +1140,7 @@ class: middle, center
 
 ---
 
+exclude: true 
 class: middle, 
 
 .width-100[![](./figures/pic/p20platf.png)]
