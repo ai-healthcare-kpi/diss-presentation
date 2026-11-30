@@ -984,6 +984,7 @@ ROC-криві та значення AUC для моделі, навченої �
 
 ---
 
+exclude: true
 class: middle, center 
 
 .width-100[![](./figures/pic/output_64_2-small.png)]
