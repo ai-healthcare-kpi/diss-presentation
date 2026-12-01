@@ -224,7 +224,7 @@ $$\hat{y} = \sigma(w_2^{\mathsf{T}} h + b_2)$$
 <div class="eq-inline">
   <span>Функція втрат:</span>
 $$\mathcal{L}(y,\hat{y}) = -\bigl[y\log\hat{y} + (1-y)\log(1-\hat{y})\bigr]$$
-<span class="eqno">(6)</span>
+<span class="eqno">(7)</span>
 </div>
 
 ---
