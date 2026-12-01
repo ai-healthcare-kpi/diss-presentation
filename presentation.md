@@ -1,7 +1,5 @@
 class: middle, center,    title-slide
 
-
-
 <br>
 .larger-x.title[Метод глибинного машинного навчання для ідентифікації, класифікації та семантичної сегментації об’єктів]
 
@@ -715,7 +713,7 @@ class:  middle
 class:  middle
 # Публікації за темою дисертації
 
-Основні результати за темою дисертації були висвітлені в .bold[22] наукових працях, які розкривають основний зміст дисертації, зокрема у 16 наукових публікаціях, з яких:
+Основні результати за темою дисертації були висвітлені в .bold[22] наукових працях, які розкривають основний зміст дисертації, зокрема у .bold[16] наукових публікаціях, з яких:
 - .bold[1 стаття] у закордонному фаховому виданні першого квартиля (Q1), 
 - .bold[7 статей] у закордонних фахових виданнях третього квартиля (Q3), 
 - .bold[6 статей] у закордонних фахових виданнях четвертого квартиля (Q4)
@@ -1024,35 +1022,7 @@ class:  middle,
 
 ---
 
-
-exclude: true
-class: black-slide, middle
-
-.qr-layout[
-.qr-text[
-
-# Повний перелік
-
-Відскануйте QR-код або перейдіть за посиланням, щоб переглянути повний перелік наукових праць.
-
-.qr-url[🔗 https://docs.google.com/spreadsheets/d/1klLBoxAHcaCt_xi6hSAnBVTWXZqS9-j743C29vdzrUs/edit?usp=sharing]
-]
-
-.qr-box[
-<div id="qr-render"></div>
-.qr-caption[Сканувати камерою]
-]
-]
-
----
-
-class: middle, center,  black-slide,  title-slide
-
-background-image: url(./figures/pic/voice-wave.gif)
-background-size: 100% 95%
-background-position: center bottom
-background-repeat: no-repeat
-
+class: middle, center,    title-slide
 
 <br>
 .larger-x.title[Метод глибинного машинного навчання для ідентифікації, класифікації та семантичної сегментації об’єктів]
@@ -1063,12 +1033,12 @@ background-repeat: no-repeat
 
 
 <br><br><br>
-.larger-x[Кочура Юрій Петрович]<br><br>
-.left[Науковий керiвник<br>
-.bold[Гордієнко Юрій Григорович], д-р. фiз.-мат. наук, проф.]  <br>
+.larger-x[КОЧУРА Юрій Петрович]<br><br>
+.left[.bold[Науковий керiвник]<br>
+ГОРДІЄНКО Юрій Григорович, д-р. фiз.-мат. наук, проф.]  <br>
 
 
- Київ &mdash; 2026 
+ Київ &mdash; 2026
 
 ---
 
