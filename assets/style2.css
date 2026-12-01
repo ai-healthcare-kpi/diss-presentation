@@ -562,7 +562,7 @@ td {
 
 .title-slide:after{
     content: '';
-    background: url("../assets/КПІ_Малий герб_білий.png") no-repeat;
+    background: url("../assets/КПІ_Малий герб_чорний.png") no-repeat;
     background-size: 65% 65%;
     width: 80px;
     height: 110px;
@@ -667,9 +667,9 @@ td {
     width: 50px; 
 }
 
-/* Стиль для публікацій ----------------------------------------------------------------- */
+/* Стиль для публікацій чорний фон----------------------------------------------------------------- */
 
-.pub-list {
+/*.pub-list {
   list-style: none;
   display: flex;
   flex-direction: column;
@@ -730,95 +730,106 @@ td {
   color: #84b0c7;
 }
 
-/* кавартилі ---------------------------------------------------------------------------- */
+/* Стиль для публікацій (для білого фону) ---------------------------------- */
+
+.pub-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.05em;
+}
+
+.pub-item {
+  display: flex;
+  gap: 1em;
+  align-items: flex-start;
+  font-size: 0.85em;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+.pub-title,
+.pub-authors,
+.pub-venue,
+.pub-meta {
+  margin: 0;
+}
+
+.pub-year {
+  background: rgba(21, 101, 192, 0.10);
+  color: #0d47a1;
+  border: 1px solid rgba(21, 101, 192, 0.55);
+  padding: 1px 8px;
+  border-radius: 4px;
+  font-size: 0.85em;
+  white-space: nowrap;
+  font-family: monospace;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.pub-content {
+  display: block;
+}
+
+.pub-title {
+  display: block;
+  color: #000000;
+  font-weight: 500;
+}
+
+.pub-authors {
+  display: block;
+  color: #37474f;
+}
+
+.pub-authors strong {
+  color: #000000;
+}
+
+.pub-venue {
+  display: block;
+  color: #1f4e6b;
+}
+
+/* рядок плашок ------------------------------------------------------------ */
 .pub-meta {
   display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
   gap: 0.4em;
   margin-top: 3px;
 }
 
-/* DOI / ISSN ---------------------------------------------------------------------------- */
+/* усі плашки: однаковий розмір і відступи (як в оригіналі) ----------------- */
+.pub-doi,
+.pub-issn,
+.pub-scopus,
+.pub-q1,
+.pub-q2,
+.pub-q3,
+.pub-q4 {
+  display: inline-block;
+  font-size: 0.78em;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0 6px;
+  border-radius: 4px;
+  border: 1px solid;
+  white-space: nowrap;
+}
+
+/* DOI / ISSN ------------------------------------------------------------- */
 .pub-doi,
 .pub-issn {
   font-family: 'Courier New', monospace;
-  font-size: 0.78em;
-  color: #C9DFF0;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  background: rgba(34, 197, 94, 0.15);
-  border: 1px solid rgba(34, 197, 94, 0.4);
-  padding: 0px 6px;
-  border-radius: 4px;
+  background: #e6f4ea;
+  color: #0a3d1f;
+  border-color: #2e7d32;
 }
-.pub-doi::before {
-  content: "DOI ";
-  color: #C9DFF0;
-  font-weight: 600;
-}
-.pub-issn::before {
-  content: "ISSN ";
-  color: #C9DFF0;
-  font-weight: 600;
-}
-.pub-doi a,
-.pub-issn a {
-  color: #C9DFF0;
-  font-weight: 600;
-  text-decoration: none;
-  border-bottom: 1px dotted rgba(122, 146, 163, 0.5);
-  transition: color 0.15s ease, border-color 0.15s ease;
-}
-.pub-doi a:hover,
-.pub-issn a:hover {
-  color: #4e9af1;
-  border-bottom-color: #4e9af1;
-}
-
-
-.pub-scopus {
-  display: inline-block;
-  background: rgba(231, 124, 37, 0.15);
-  color: #e77c25;
-  border: 1px solid rgba(231, 124, 37, 0.4);
-  padding: 0px 6px;
-  border-radius: 4px;
-  font-size: 0.78em;
-  font-family: Arial, sans-serif;
-  font-weight: 600;
-  letter-spacing: 0.03em;
-}
-
-.pub-q1 {
-  background: rgba(34, 197, 94, 0.15);
-  color: #22c55e;
-  border: 1px solid rgba(34, 197, 94, 0.4);
-  padding: 0px 6px;
-  border-radius: 4px;
-}
-
-.pub-q2 {
-  background: rgba(250, 204, 21, 0.15);
-  color: #facc15;
-  border: 1px solid rgba(250, 204, 21, 0.4);
-  padding: 0px 6px;
-  border-radius: 4px;
-}
-
-.pub-q3 {
-  background: rgba(249, 115, 22, 0.15);
-  color: #f97316;
-  border: 1px solid rgba(249, 115, 22, 0.4);
-  padding: 0px 6px;
-  border-radius: 4px;
-}
-
-.pub-q4 {
-  background: rgba(239, 120, 68, 0.15);
-  color: #E6C273;
-  border: 1px solid rgba(239, 120, 68, 0.4);
-  padding: 0px 6px;
-  border-radius: 4px;
-}
+.pub-doi::before  { content: "DOI ";  color: #0a3d1f; font-weight: 700; }
+.pub-issn::before { content: "ISSN "; color: #0a3d1f; font-weight: 700; }
 
    /*QR SLIDE LAYOUT*/
 
@@ -837,9 +848,9 @@ td {
 }
  
 .qr-text h2 {
-  font-size: 0.6em;
-  font-weight: 400;
-  opacity: 0.7;
+  font-size: 0.8em;
+  font-weight: 1000;
+  opacity: 1.0;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   margin: 0 0 0.5em;
@@ -1034,3 +1045,50 @@ td {
   object-fit: contain;
 }
 
+.eq {
+  display: grid;
+  grid-template-columns: 1fr auto;  /* формула | номер */
+  align-items: center;
+  width: 100%;
+}
+
+.eq .katex-display,
+.eq > .katex {
+  grid-column: 1;
+  justify-self: center;   /* формула по центру вільного місця */
+  margin: 0.5em 0;
+}
+
+.eqno {
+  grid-column: 2;         /* номер у правій колонці, біля краю */
+  padding-left: 1em;
+}
+
+.eq-inline {
+  display: grid;
+  grid-template-columns: auto 1fr auto;  /* текст | формула | номер */
+  align-items: center;
+  width: 100%;
+}
+.eq-inline .eqno {
+  padding-left: 0.5em;
+}
+
+.eq-inline > span:first-child {
+  grid-column: 1;
+}
+
+.eq-inline .katex-display {
+  grid-column: 2;
+  justify-self: center;
+  margin: 0.5em 0;
+}
+
+.eq-inline .eqno {
+  grid-column: 3;   /* перебиває grid-column: 2 із загального .eqno */
+  padding-left: 0.5em;
+}
+
+.katex {
+  font-size: 1em;   /* замість стандартних 1.21em */
+}
